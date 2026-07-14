@@ -1,0 +1,30 @@
+.eligibility-container {
+  width: 85%;
+  margin: 30px auto;
+}
+
+.eligibility-container h1 {
+  text-align: center;
+  color: #0b5ed7;
+  margin-bottom: 30px;
+}
+
+.eligibility-card {
+  background: white;
+  border-radius: 10px;
+  padding: 20px;
+  margin-bottom: 20px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+}
+
+.eligibility-card h2 {
+  color: #0b5ed7;
+}
+
+.eligibility-card p {
+  margin: 10px 0;
+}
+
+.eligibility-card strong {
+  color: #222;
+}

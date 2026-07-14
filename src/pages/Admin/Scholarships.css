@@ -1,0 +1,55 @@
+.admin-scholarships{
+    width:90%;
+    margin:30px auto;
+}
+
+.admin-scholarships h1{
+    text-align:center;
+    color:#0b5ed7;
+}
+
+.scholarship-form{
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:15px;
+    margin:25px 0;
+}
+
+.scholarship-form input,
+.scholarship-form textarea{
+    padding:10px;
+    border:1px solid #ccc;
+    border-radius:6px;
+}
+
+.scholarship-form textarea{
+    grid-column:1/3;
+    height:100px;
+}
+
+.scholarship-form button{
+    grid-column:1/3;
+    padding:12px;
+    background:#0b5ed7;
+    color:white;
+    border:none;
+    border-radius:6px;
+    cursor:pointer;
+}
+
+.scholarship-card{
+    margin-top:20px;
+    padding:20px;
+    background:#fff;
+    border-radius:10px;
+    box-shadow:0 4px 8px rgba(0,0,0,.15);
+}
+
+.scholarship-card button{
+    background:red;
+    color:white;
+    border:none;
+    padding:8px 16px;
+    border-radius:5px;
+    cursor:pointer;
+}

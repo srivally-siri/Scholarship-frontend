@@ -1,0 +1,26 @@
+.students-container{
+    width:90%;
+    margin:30px auto;
+}
+
+.students-container h1{
+    text-align:center;
+    color:#0b5ed7;
+    margin-bottom:30px;
+}
+
+.student-card{
+    background:white;
+    padding:20px;
+    margin-bottom:20px;
+    border-radius:10px;
+    box-shadow:0 4px 10px rgba(0,0,0,.15);
+}
+
+.student-card h2{
+    color:#0b5ed7;
+}
+
+.student-card p{
+    margin:8px 0;
+}

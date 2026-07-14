@@ -1,0 +1,37 @@
+.details-container {
+  width: 80%;
+  margin: 40px auto;
+  background: white;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.15);
+}
+
+.details-container h1 {
+  color: #0b5ed7;
+  margin-bottom: 20px;
+}
+
+.details-container p {
+  font-size: 18px;
+  margin: 12px 0;
+  color: #444;
+}
+
+.details-container strong {
+  color: #222;
+}
+
+.details-container a {
+  display: inline-block;
+  margin-top: 20px;
+  text-decoration: none;
+  background: #0b5ed7;
+  color: white;
+  padding: 12px 20px;
+  border-radius: 6px;
+}
+
+.details-container a:hover {
+  background: #084298;
+}
